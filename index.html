@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spin the Wheel — Free Online Random Wheel Spinner & Name Picker</title>
+    <meta
+      name="description"
+      content="Spin the wheel to pick a random winner instantly. Free online wheel spinner for decisions, name picking, giveaways, classroom games, and game nights. No signup needed."
+    />
+    <meta
+      name="keywords"
+      content="spin the wheel, wheel spinner, random wheel, spin wheel online, random name picker, wheel of names, decision wheel, prize wheel, random picker wheel, spinner wheel, wheel decide, pick a winner, random choice wheel, giveaway spinner, classroom spinner"
+    />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <meta name="author" content="Lucky Loop" />
+    <meta name="theme-color" content="#d9ff57" />
+    <link rel="canonical" href="https://luckyloop.app/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Spin the Wheel — Free Random Wheel Spinner Online" />
+    <meta
+      property="og:description"
+      content="Spin the wheel to pick a random winner. Add your own names or options, give it a spin, and let fate decide. Free, instant, no signup."
+    />
+    <meta property="og:url" content="https://luckyloop.app/" />
+    <meta property="og:site_name" content="Lucky Loop — Spin the Wheel" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Spin the Wheel — Free Random Wheel Spinner Online" />
+    <meta
+      name="twitter:description"
+      content="Spin the wheel to pick a random winner. Add names, spin, decide. Free online tool for giveaways, classrooms, and game nights."
+    />
+
+    <!-- Structured Data: WebApplication -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Lucky Loop — Spin the Wheel",
+        "url": "https://luckyloop.app/",
+        "description": "Free online spin the wheel tool. Add custom names or options, spin the random wheel, and pick a winner instantly. Perfect for giveaways, classrooms, decisions, and game nights.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "browserRequirements": "Requires JavaScript",
+        "featureList": [
+          "Custom entries up to 12",
+          "Sound effects",
+          "Confetti celebration",
+          "Remove winner after spin",
+          "Shuffle entries",
+          "Keyboard shortcut to spin"
+        ]
+      }
+    </script>
+
+    <!-- Structured Data: FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I spin the wheel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Click the Spin button in the center of the wheel or press the Space bar on your keyboard. The wheel will spin and land on a random entry."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the spin the wheel tool free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Lucky Loop is completely free to use. No signup, no account, no ads. Just add your entries and spin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many names can I add to the wheel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can add between 2 and 12 entries to the wheel. Each entry gets an equal-sized slice for a fair spin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use this as a random name picker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutely. Add the names of participants, spin the wheel, and it will randomly pick a winner. Great for classrooms, giveaways, and team activities."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the wheel remember my entries?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, your entries are saved in your browser so they persist between visits. Use the Reset button to restore the default lineup."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Lucky Loop — Spin the Wheel home">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>Lucky Loop</span>
+        </a>
+        <p class="topbar-note">Spin the wheel. Leave it to chance.</p>
+        <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true">
+          <span class="sound-icon" aria-hidden="true">♪</span>
+          <span class="sound-label">Sound on</span>
+        </button>
+      </header>
+
+      <section class="hero" aria-labelledby="pageTitle">
+        <div class="intro-copy">
+          <p class="eyebrow"><span>01</span> The fairest way to choose</p>
+          <h1 id="pageTitle">Spin the Wheel.<br /><em>Pick a Winner.</em></h1>
+          <p class="lede">
+            The free online <strong>random wheel spinner</strong> for decisions, name picking, giveaways, and game nights.
+            Add your options, give the wheel a whirl, and let a tiny bit of chaos make the call.
+          </p>
+          <div class="quick-stats" aria-label="Wheel spinner status">
+            <div>
+              <strong id="entryCount">6</strong>
+              <span>entries</span>
+            </div>
+            <div>
+              <strong id="spinCount">0</strong>
+              <span>spins</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="wheel-stage">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <span class="spark spark-one" aria-hidden="true">✦</span>
+          <span class="spark spark-two" aria-hidden="true">✦</span>
+          <span class="spark spark-three" aria-hidden="true">✦</span>
+
+          <div class="pointer" aria-hidden="true">
+            <span></span>
+          </div>
+
+          <div class="wheel-wrap" id="wheelWrap">
+            <canvas id="wheelCanvas" width="720" height="720" aria-label="Random spinner wheel with entries"></canvas>
+            <button class="spin-button" id="spinButton" type="button" aria-describedby="spinHint">
+              <span>Spin</span>
+              <small>the wheel</small>
+            </button>
+          </div>
+          <p class="spin-hint" id="spinHint">Press <kbd>Space</kbd> to spin the wheel</p>
+        </div>
+      </section>
+
+      <section class="control-deck" aria-labelledby="entriesTitle">
+        <div class="deck-heading">
+          <div>
+            <p class="eyebrow"><span>02</span> Set the lineup</p>
+            <h2 id="entriesTitle">Who's in the Wheel?</h2>
+          </div>
+          <p class="deck-copy">Add names, options, or prizes. Two entries minimum, twelve maximum. Everyone gets an equal shot on the spinner wheel.</p>
+        </div>
+
+        <form class="entry-form" id="entryForm">
+          <label for="entryInput">Add a name or option to the wheel</label>
+          <div class="input-row">
+            <input
+              id="entryInput"
+              name="entry"
+              type="text"
+              maxlength="24"
+              placeholder="Type a name to spin…"
+              autocomplete="off"
+            />
+            <button type="submit">Add entry <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="entries-panel">
+          <div class="entries-toolbar">
+            <span>Your wheel entries</span>
+            <div>
+              <button class="text-button" id="shuffleButton" type="button">Shuffle</button>
+              <button class="text-button" id="resetButton" type="button">Reset</button>
+            </div>
+          </div>
+          <ul class="entry-list" id="entryList" aria-label="Current wheel spinner entries"></ul>
+        </div>
+
+        <label class="remove-option">
+          <input id="removeWinner" type="checkbox" />
+          <span class="custom-checkbox" aria-hidden="true"></span>
+          <span>
+            <strong>One and done</strong>
+            Remove each winner after their spin
+          </span>
+        </label>
+      </section>
+
+      <!-- SEO content section — visible, useful, keyword-rich -->
+      <section style="max-width:780px;margin:60px auto 0;padding:0 20px;color:var(--muted);font-size:0.95rem;line-height:1.7">
+        <h2 style="font-family:var(--display);font-size:clamp(1.6rem,3vw,2.4rem);color:var(--ink);letter-spacing:-0.03em;text-transform:uppercase;margin:0 0 18px">How to Spin the Wheel</h2>
+        <p>
+          <strong>Lucky Loop</strong> is a free online <strong>spin the wheel</strong> tool that randomly picks a winner from your custom list. Use it as a <strong>random name picker</strong> for classrooms, a <strong>prize wheel</strong> for giveaways, or a <strong>decision wheel</strong> when you can't choose what's for dinner. Add up to 12 entries, hit Spin (or press <kbd>Space</kbd>), and the wheel does the rest.
+        </p>
+
+        <h3 style="font-family:var(--display);font-size:1.15rem;color:var(--ink);letter-spacing:-0.02em;text-transform:uppercase;margin:28px 0 10px">Popular uses for the wheel spinner</h3>
+        <ul style="padding-left:20px;margin:0 0 24px">
+          <li><strong>Classroom spinner</strong> — randomly call on students or assign groups</li>
+          <li><strong>Giveaway wheel</strong> — pick contest and raffle winners live</li>
+          <li><strong>Decision maker</strong> — settle debates, pick restaurants, choose movies</li>
+          <li><strong>Game night spinner</strong> — assign turns, challenges, or truth-or-dare</li>
+          <li><strong>Team picker</strong> — split players into fair, random teams</li>
+        </ul>
+
+        <h3 style="font-family:var(--display);font-size:1.15rem;color:var(--ink);letter-spacing:-0.02em;text-transform:uppercase;margin:28px 0 10px">Why Lucky Loop?</h3>
+        <p>
+          No ads, no sign-up, no tracking. Just a fast, beautiful <strong>wheel spinner</strong> that works on any device. Your entries are saved locally so they're ready when you come back. Sound effects and confetti make every spin feel like an event. Whether you need a <strong>random picker wheel</strong> for work or a <strong>spin the wheel</strong> game for fun — Lucky Loop has you covered.
+        </p>
+      </section>
+    </main>
+
+    <dialog class="winner-dialog" id="winnerDialog" aria-labelledby="winnerTitle">
+      <button class="dialog-close" id="closeDialog" type="button" aria-label="Close winner dialog">×</button>
+      <div class="winner-burst" aria-hidden="true">
+        <span>✦</span><span>✦</span><span>✦</span><span>✦</span>
+      </div>
+      <p class="eyebrow">And the wheel chose…</p>
+      <h2 id="winnerTitle">Maya</h2>
+      <p class="winner-copy">A decision has been made. No appeals accepted.</p>
+      <div class="dialog-actions">
+        <button class="primary-action" id="spinAgain" type="button">Spin again</button>
+        <button class="secondary-action" id="doneButton" type="button">Done</button>
+      </div>
+    </dialog>
+
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
